@@ -1,0 +1,350 @@
+{
+  "Source": {
+    "simulink_block": "simulink/Sources/Constant",
+    "category": "source",
+    "default_params": {
+      "Value": "vin"
+    },
+    "ports": {
+      "in": 0,
+      "out": 1
+    }
+  },
+  "Controller": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "control",
+    "default_params": {},
+    "ports": {
+      "in": 3,
+      "out": 1
+    }
+  },
+  "PWM": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "control",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "InterleavedPWM": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "control",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "PhaseShiftPWM": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "control",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "GateDriver": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "driver",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "InputBridge": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "ClampStage": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "ForwardSwitch": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "PushPullStage": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 2
+    }
+  },
+  "FlybackStage": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "FullBridge": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "HalfBridge": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 2
+    }
+  },
+  "PrimaryBridge": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "SecondaryBridge": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "BuckStage": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "BoostStage": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "PhaseLeg": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "power_stage",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "EMIFilter": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "filter",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "DCLinkCap": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "storage",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "Transformer": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "magnetic",
+    "default_params": {},
+    "ports": {
+      "in": 3,
+      "out": 2
+    }
+  },
+  "MagnetizingBranch": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "magnetic",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "ResonantInductor": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "resonant",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "ResonantCapacitor": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "resonant",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "SynchronousRectifier": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "rectification",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "Rectifier": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "rectification",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "LCFilter": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "filter",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "BidirectionalFilter": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "filter",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "OutputInductor": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "filter",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "OutputCapacitor": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "storage",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "BoostInductor": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "filter",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 2
+    }
+  },
+  "BoostDiode": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "rectification",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "OutputCombiner": {
+    "simulink_block": "simulink/Signal Routing/Mux",
+    "category": "merge",
+    "default_params": {
+      "Inputs": "2"
+    },
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "Measurement": {
+    "simulink_block": "simulink/Math Operations/Gain",
+    "category": "measurement",
+    "default_params": {
+      "Gain": "1.0"
+    },
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "VoltageSense": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "measurement",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 1
+    }
+  },
+  "CurrentSense": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "measurement",
+    "default_params": {},
+    "ports": {
+      "in": 2,
+      "out": 1
+    }
+  },
+  "Feedback": {
+    "simulink_block": "simulink/Ports & Subsystems/Subsystem",
+    "category": "feedback",
+    "default_params": {},
+    "ports": {
+      "in": 3,
+      "out": 1
+    }
+  },
+  "Load": {
+    "simulink_block": "simulink/Sinks/Scope",
+    "category": "load",
+    "default_params": {},
+    "ports": {
+      "in": 1,
+      "out": 0
+    }
+  }
+}

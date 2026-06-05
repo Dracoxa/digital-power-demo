@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Power Web Workbench</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <div class="eyebrow">Digital Power Demo</div>
+          <h1>网页工作台</h1>
+          <p>把需求约束、拓扑推荐、导出结果和工程交付放到一个适合演示的单页桌面里。</p>
+        </div>
+
+        <section class="side-panel">
+          <div class="panel-title">场景列表</div>
+          <div id="scenarioList" class="scenario-list"></div>
+        </section>
+
+        <section class="side-panel">
+          <div class="panel-title">当前链路</div>
+          <ul class="rail-list">
+            <li>需求解析与结构化约束</li>
+            <li>历史库检索与分流判定</li>
+            <li>规则生成 / GNN 原型补位</li>
+            <li>Top3 拓扑推荐与对比</li>
+            <li>Simulink 导出与交付</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow">Desktop-style Single Page</div>
+            <h2 id="heroTitle"></h2>
+            <p id="heroDescription"></p>
+            <div class="hero-actions">
+              <button id="focusTop1Button" class="primary-button" type="button">聚焦 Top1</button>
+              <button id="focusExportButton" class="ghost-button" type="button">查看导出</button>
+            </div>
+          </div>
+          <div class="hero-metrics" id="heroMetrics"></div>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel wide-panel">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Requirement</div>
+                <h3>任务约束</h3>
+              </div>
+              <span id="routeBadge" class="route-badge"></span>
+            </div>
+            <div class="constraint-grid" id="constraintGrid"></div>
+            <div class="pipeline-ribbon" id="pipelineRibbon"></div>
+          </article>
+
+          <article class="panel">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">History Match</div>
+                <h3>路由与命中</h3>
+              </div>
+            </div>
+            <div id="historyRanking" class="history-ranking"></div>
+          </article>
+
+          <article class="panel" id="top1Panel">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Selected Topology</div>
+                <h3>Top1 深入</h3>
+              </div>
+            </div>
+            <div id="top1Summary" class="top1-summary"></div>
+            <div id="top1Topology" class="topology-stage large-stage"></div>
+            <div id="top1Metrics" class="metric-bars"></div>
+          </article>
+
+          <article class="panel">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Top 3</div>
+                <h3>候选对比</h3>
+              </div>
+            </div>
+            <div id="topologyCards" class="topology-cards"></div>
+          </article>
+
+          <article class="panel">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Artifacts</div>
+                <h3>导出工件</h3>
+              </div>
+            </div>
+            <div id="artifactGrid" class="artifact-grid"></div>
+          </article>
+
+          <article class="panel" id="exportPanel">
+            <div class="section-header">
+              <div>
+                <div class="section-kicker">Project Notes</div>
+                <h3>汇报口径</h3>
+              </div>
+            </div>
+            <div id="reportBlock" class="report-block"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

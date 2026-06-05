@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+outputs/
+*.slx
+*.bak
+*.zip
+
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
